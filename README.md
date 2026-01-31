@@ -15,6 +15,7 @@ Script para gerar PDF de tickets de campanha para clube de desbravadores.
 Execute os scripts Python diretamente:
 
 ```bash
+pip install pillow
 python index.py
 python roteiro_cerimonialista.py
 ```
